@@ -1,4 +1,5 @@
-<img width="1776" height="592" alt="WhatsApp Image 2026-12-07 at 17 16 06" src="https://github.com/user-attachments/assets/6be44255-8001-417b-847f-3eb2e185e9ff" />
+<img width="1776" height="592" alt="catkompe" src="https://github.com/user-attachments/assets/d74616ef-54d0-42a0-82b5-d1ed12650a3f" />
+
 
 ## About Me:
 I am an Informatics Engineering student who is studying programming related to the world of AI and is currently studying web development.
